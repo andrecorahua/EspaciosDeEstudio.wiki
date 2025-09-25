@@ -1,0 +1,1 @@
+> **QR de Aulario**: https://docs.google.com/spreadsheets/d/1_ptp0UH0i4CBiRQ3JHD7xuODbXVU-pdJlww7zTw3Law/edit?usp=drivesdk
